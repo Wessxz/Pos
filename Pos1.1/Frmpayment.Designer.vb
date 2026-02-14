@@ -6,6 +6,8 @@ Partial Class frmPayment
 
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        Me.pnlTop = New System.Windows.Forms.Panel()
+        Me.lblTitle = New System.Windows.Forms.Label()
         Me.lvPayment = New System.Windows.Forms.ListView()
         Me.colItemCode = CType(New System.Windows.Forms.ColumnHeader(), System.Windows.Forms.ColumnHeader)
         Me.colDescription = CType(New System.Windows.Forms.ColumnHeader(), System.Windows.Forms.ColumnHeader)
@@ -18,7 +20,29 @@ Partial Class frmPayment
         Me.lblChange = New System.Windows.Forms.Label()
         Me.btnPay = New System.Windows.Forms.Button()
         Me.rtbReceipt = New System.Windows.Forms.RichTextBox()
+        Me.pnlTop.SuspendLayout()
         Me.SuspendLayout()
+        '
+        'pnlTop
+        '
+        Me.pnlTop.BackColor = System.Drawing.Color.SlateGray
+        Me.pnlTop.Controls.Add(Me.lblTitle)
+        Me.pnlTop.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlTop.Location = New System.Drawing.Point(0, 0)
+        Me.pnlTop.Name = "pnlTop"
+        Me.pnlTop.Size = New System.Drawing.Size(960, 50)
+        Me.pnlTop.TabIndex = 0
+        '
+        'lblTitle
+        '
+        Me.lblTitle.AutoSize = True
+        Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 14.0!, System.Drawing.FontStyle.Bold)
+        Me.lblTitle.ForeColor = System.Drawing.Color.White
+        Me.lblTitle.Location = New System.Drawing.Point(15, 10)
+        Me.lblTitle.Name = "lblTitle"
+        Me.lblTitle.Size = New System.Drawing.Size(154, 32)
+        Me.lblTitle.TabIndex = 0
+        Me.lblTitle.Text = "💰 Payment"
         '
         'lvPayment
         '
@@ -27,10 +51,10 @@ Partial Class frmPayment
         Me.lvPayment.FullRowSelect = True
         Me.lvPayment.GridLines = True
         Me.lvPayment.HideSelection = False
-        Me.lvPayment.Location = New System.Drawing.Point(20, 20)
+        Me.lvPayment.Location = New System.Drawing.Point(20, 70)
         Me.lvPayment.Name = "lvPayment"
         Me.lvPayment.Size = New System.Drawing.Size(600, 350)
-        Me.lvPayment.TabIndex = 0
+        Me.lvPayment.TabIndex = 1
         Me.lvPayment.UseCompatibleStateImageBehavior = False
         Me.lvPayment.View = System.Windows.Forms.View.Details
         '
@@ -61,10 +85,10 @@ Partial Class frmPayment
         'lblTotal
         '
         Me.lblTotal.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblTotal.Location = New System.Drawing.Point(420, 380)
+        Me.lblTotal.Location = New System.Drawing.Point(234, 432)
         Me.lblTotal.Name = "lblTotal"
-        Me.lblTotal.Size = New System.Drawing.Size(200, 25)
-        Me.lblTotal.TabIndex = 6
+        Me.lblTotal.Size = New System.Drawing.Size(134, 25)
+        Me.lblTotal.TabIndex = 5
         Me.lblTotal.Text = "Total: ₱0.00"
         Me.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
@@ -73,26 +97,26 @@ Partial Class frmPayment
         Me.cmbPaymentMethod.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cmbPaymentMethod.Font = New System.Drawing.Font("Segoe UI", 11.0!)
         Me.cmbPaymentMethod.Items.AddRange(New Object() {"Cash", "GCash", "Credit Card"})
-        Me.cmbPaymentMethod.Location = New System.Drawing.Point(20, 380)
+        Me.cmbPaymentMethod.Location = New System.Drawing.Point(20, 465)
         Me.cmbPaymentMethod.Name = "cmbPaymentMethod"
-        Me.cmbPaymentMethod.Size = New System.Drawing.Size(180, 28)
-        Me.cmbPaymentMethod.TabIndex = 1
+        Me.cmbPaymentMethod.Size = New System.Drawing.Size(180, 33)
+        Me.cmbPaymentMethod.TabIndex = 2
         '
         'txtCash
         '
         Me.txtCash.Font = New System.Drawing.Font("Segoe UI", 11.0!)
-        Me.txtCash.Location = New System.Drawing.Point(220, 380)
+        Me.txtCash.Location = New System.Drawing.Point(20, 427)
         Me.txtCash.Name = "txtCash"
-        Me.txtCash.Size = New System.Drawing.Size(100, 27)
-        Me.txtCash.TabIndex = 2
+        Me.txtCash.Size = New System.Drawing.Size(180, 32)
+        Me.txtCash.TabIndex = 3
         '
         'lblChange
         '
         Me.lblChange.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
-        Me.lblChange.Location = New System.Drawing.Point(220, 415)
+        Me.lblChange.Location = New System.Drawing.Point(244, 465)
         Me.lblChange.Name = "lblChange"
-        Me.lblChange.Size = New System.Drawing.Size(200, 25)
-        Me.lblChange.TabIndex = 5
+        Me.lblChange.Size = New System.Drawing.Size(209, 36)
+        Me.lblChange.TabIndex = 6
         Me.lblChange.Text = "Change: ₱0.00"
         '
         'btnPay
@@ -101,26 +125,28 @@ Partial Class frmPayment
         Me.btnPay.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.btnPay.Font = New System.Drawing.Font("Segoe UI", 12.0!, System.Drawing.FontStyle.Bold)
         Me.btnPay.ForeColor = System.Drawing.Color.White
-        Me.btnPay.Location = New System.Drawing.Point(520, 408)
+        Me.btnPay.Location = New System.Drawing.Point(449, 430)
         Me.btnPay.Name = "btnPay"
-        Me.btnPay.Size = New System.Drawing.Size(100, 42)
+        Me.btnPay.Size = New System.Drawing.Size(171, 60)
         Me.btnPay.TabIndex = 4
-        Me.btnPay.Text = "Pay"
+        Me.btnPay.Text = "💵 Pay"
         Me.btnPay.UseVisualStyleBackColor = False
         '
         'rtbReceipt
         '
         Me.rtbReceipt.Font = New System.Drawing.Font("Consolas", 10.0!)
-        Me.rtbReceipt.Location = New System.Drawing.Point(640, 20)
+        Me.rtbReceipt.Location = New System.Drawing.Point(640, 70)
         Me.rtbReceipt.Name = "rtbReceipt"
         Me.rtbReceipt.ReadOnly = True
         Me.rtbReceipt.Size = New System.Drawing.Size(300, 420)
-        Me.rtbReceipt.TabIndex = 3
+        Me.rtbReceipt.TabIndex = 7
         Me.rtbReceipt.Text = ""
         '
         'frmPayment
         '
-        Me.ClientSize = New System.Drawing.Size(960, 460)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(960, 510)
         Me.Controls.Add(Me.rtbReceipt)
         Me.Controls.Add(Me.btnPay)
         Me.Controls.Add(Me.lblChange)
@@ -128,15 +154,20 @@ Partial Class frmPayment
         Me.Controls.Add(Me.cmbPaymentMethod)
         Me.Controls.Add(Me.lblTotal)
         Me.Controls.Add(Me.lvPayment)
+        Me.Controls.Add(Me.pnlTop)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog
         Me.Name = "frmPayment"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Payment"
+        Me.pnlTop.ResumeLayout(False)
+        Me.pnlTop.PerformLayout()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
     End Sub
 
+    Friend WithEvents pnlTop As Panel
+    Friend WithEvents lblTitle As Label
     Friend WithEvents lvPayment As ListView
     Friend WithEvents colItemCode As ColumnHeader
     Friend WithEvents colDescription As ColumnHeader

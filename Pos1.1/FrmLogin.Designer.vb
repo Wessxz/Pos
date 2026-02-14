@@ -1,189 +1,184 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class FrmLogin
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
-    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
-        Try
-            If disposing AndAlso components IsNot Nothing Then
-                components.Dispose()
-            End If
-        Finally
-            MyBase.Dispose(disposing)
-        End Try
-    End Sub
-
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.txtpass = New System.Windows.Forms.TextBox()
-        Me.txtuser = New System.Windows.Forms.TextBox()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.lblrole = New System.Windows.Forms.Label()
-        Me.DASDA = New System.Windows.Forms.Label()
-        Me.GroupBox2 = New System.Windows.Forms.GroupBox()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
-        Me.btnlogin = New System.Windows.Forms.Button()
-        Me.GroupBox1.SuspendLayout()
-        Me.GroupBox2.SuspendLayout()
+        Me.pnlHeader = New System.Windows.Forms.Panel()
+        Me.lblTitle = New System.Windows.Forms.Label()
+        Me.pnlLogin = New System.Windows.Forms.Panel()
+        Me.lblRoleTitle = New System.Windows.Forms.Label()
+        Me.lblRole = New System.Windows.Forms.Label()
+        Me.LabelUser = New System.Windows.Forms.Label()
+        Me.txtUser = New System.Windows.Forms.TextBox()
+        Me.LabelPass = New System.Windows.Forms.Label()
+        Me.txtPass = New System.Windows.Forms.TextBox()
+        Me.btnLogin = New System.Windows.Forms.Button()
+        Me.btnCancel = New System.Windows.Forms.Button()
+        Me.pnlHeader.SuspendLayout()
+        Me.pnlLogin.SuspendLayout()
         Me.SuspendLayout()
         '
-        'txtpass
+        'pnlHeader
         '
-        Me.txtpass.Font = New System.Drawing.Font("Segoe UI", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtpass.Location = New System.Drawing.Point(129, 121)
-        Me.txtpass.Name = "txtpass"
-        Me.txtpass.PasswordChar = Global.Microsoft.VisualBasic.ChrW(42)
-        Me.txtpass.Size = New System.Drawing.Size(128, 22)
-        Me.txtpass.TabIndex = 0
-        Me.txtpass.UseSystemPasswordChar = True
+        Me.pnlHeader.BackColor = System.Drawing.Color.DimGray
+        Me.pnlHeader.Controls.Add(Me.lblTitle)
+        Me.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top
+        Me.pnlHeader.Location = New System.Drawing.Point(0, 0)
+        Me.pnlHeader.Name = "pnlHeader"
+        Me.pnlHeader.Size = New System.Drawing.Size(540, 130)
+        Me.pnlHeader.TabIndex = 0
         '
-        'txtuser
+        'lblTitle
         '
-        Me.txtuser.Font = New System.Drawing.Font("Segoe UI", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtuser.Location = New System.Drawing.Point(129, 80)
-        Me.txtuser.Name = "txtuser"
-        Me.txtuser.Size = New System.Drawing.Size(128, 22)
-        Me.txtuser.TabIndex = 0
+        Me.lblTitle.AutoSize = True
+        Me.lblTitle.Font = New System.Drawing.Font("Segoe UI", 18.0!, System.Drawing.FontStyle.Bold)
+        Me.lblTitle.ForeColor = System.Drawing.Color.White
+        Me.lblTitle.Location = New System.Drawing.Point(30, 45)
+        Me.lblTitle.Name = "lblTitle"
+        Me.lblTitle.Size = New System.Drawing.Size(408, 41)
+        Me.lblTitle.TabIndex = 0
+        Me.lblTitle.Text = "🛒 POINT OF SALE SYSTEM"
         '
-        'Label1
+        'pnlLogin
         '
-        Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Yu Gothic UI Semibold", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(55, 82)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(69, 15)
-        Me.Label1.TabIndex = 1
-        Me.Label1.Text = "USERNAME"
+        Me.pnlLogin.BackColor = System.Drawing.Color.FromArgb(CType(CType(247, Byte), Integer), CType(CType(247, Byte), Integer), CType(CType(247, Byte), Integer))
+        Me.pnlLogin.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.pnlLogin.Controls.Add(Me.lblRoleTitle)
+        Me.pnlLogin.Controls.Add(Me.lblRole)
+        Me.pnlLogin.Controls.Add(Me.LabelUser)
+        Me.pnlLogin.Controls.Add(Me.txtUser)
+        Me.pnlLogin.Controls.Add(Me.LabelPass)
+        Me.pnlLogin.Controls.Add(Me.txtPass)
+        Me.pnlLogin.Location = New System.Drawing.Point(30, 150)
+        Me.pnlLogin.Name = "pnlLogin"
+        Me.pnlLogin.Size = New System.Drawing.Size(480, 260)
+        Me.pnlLogin.TabIndex = 1
         '
-        'Label2
+        'lblRoleTitle
         '
-        Me.Label2.AutoSize = True
-        Me.Label2.Font = New System.Drawing.Font("Yu Gothic UI Semibold", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(55, 123)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(73, 15)
-        Me.Label2.TabIndex = 2
-        Me.Label2.Text = "PASSWORD"
+        Me.lblRoleTitle.AutoSize = True
+        Me.lblRoleTitle.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.lblRoleTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(44, Byte), Integer), CType(CType(62, Byte), Integer), CType(CType(80, Byte), Integer))
+        Me.lblRoleTitle.Location = New System.Drawing.Point(30, 140)
+        Me.lblRoleTitle.Name = "lblRoleTitle"
+        Me.lblRoleTitle.Size = New System.Drawing.Size(52, 23)
+        Me.lblRoleTitle.TabIndex = 4
+        Me.lblRoleTitle.Text = "ROLE"
         '
-        'GroupBox1
+        'lblRole
         '
-        Me.GroupBox1.BackColor = System.Drawing.Color.FromArgb(CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GroupBox1.Controls.Add(Me.lblrole)
-        Me.GroupBox1.Controls.Add(Me.DASDA)
-        Me.GroupBox1.Controls.Add(Me.Label2)
-        Me.GroupBox1.Controls.Add(Me.Label1)
-        Me.GroupBox1.Controls.Add(Me.txtuser)
-        Me.GroupBox1.Controls.Add(Me.txtpass)
-        Me.GroupBox1.Location = New System.Drawing.Point(45, 130)
-        Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Size = New System.Drawing.Size(305, 260)
-        Me.GroupBox1.TabIndex = 3
-        Me.GroupBox1.TabStop = False
+        Me.lblRole.AutoSize = True
+        Me.lblRole.Font = New System.Drawing.Font("Segoe UI", 10.0!)
+        Me.lblRole.ForeColor = System.Drawing.Color.FromArgb(CType(CType(44, Byte), Integer), CType(CType(62, Byte), Integer), CType(CType(80, Byte), Integer))
+        Me.lblRole.Location = New System.Drawing.Point(150, 140)
+        Me.lblRole.Name = "lblRole"
+        Me.lblRole.Size = New System.Drawing.Size(22, 23)
+        Me.lblRole.TabIndex = 5
+        Me.lblRole.Text = "..."
         '
-        'lblrole
+        'LabelUser
         '
-        Me.lblrole.AutoSize = True
-        Me.lblrole.Font = New System.Drawing.Font("Yu Gothic UI Semibold", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblrole.Location = New System.Drawing.Point(130, 159)
-        Me.lblrole.Name = "lblrole"
-        Me.lblrole.Size = New System.Drawing.Size(16, 15)
-        Me.lblrole.TabIndex = 4
-        Me.lblrole.Text = "..."
+        Me.LabelUser.AutoSize = True
+        Me.LabelUser.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.LabelUser.ForeColor = System.Drawing.Color.FromArgb(CType(CType(44, Byte), Integer), CType(CType(62, Byte), Integer), CType(CType(80, Byte), Integer))
+        Me.LabelUser.Location = New System.Drawing.Point(30, 30)
+        Me.LabelUser.Name = "LabelUser"
+        Me.LabelUser.Size = New System.Drawing.Size(102, 23)
+        Me.LabelUser.TabIndex = 0
+        Me.LabelUser.Text = "USERNAME"
         '
-        'DASDA
+        'txtUser
         '
-        Me.DASDA.AutoSize = True
-        Me.DASDA.Font = New System.Drawing.Font("Yu Gothic UI Semibold", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DASDA.Location = New System.Drawing.Point(91, 161)
-        Me.DASDA.Name = "DASDA"
-        Me.DASDA.Size = New System.Drawing.Size(33, 13)
-        Me.DASDA.TabIndex = 3
-        Me.DASDA.Text = "ROLE"
+        Me.txtUser.BackColor = System.Drawing.Color.White
+        Me.txtUser.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtUser.Font = New System.Drawing.Font("Segoe UI", 11.0!)
+        Me.txtUser.Location = New System.Drawing.Point(150, 25)
+        Me.txtUser.Name = "txtUser"
+        Me.txtUser.Size = New System.Drawing.Size(280, 32)
+        Me.txtUser.TabIndex = 1
         '
-        'GroupBox2
+        'LabelPass
         '
-        Me.GroupBox2.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.GroupBox2.Controls.Add(Me.Label3)
-        Me.GroupBox2.Location = New System.Drawing.Point(-1, -3)
-        Me.GroupBox2.Name = "GroupBox2"
-        Me.GroupBox2.Size = New System.Drawing.Size(407, 109)
-        Me.GroupBox2.TabIndex = 4
-        Me.GroupBox2.TabStop = False
+        Me.LabelPass.AutoSize = True
+        Me.LabelPass.Font = New System.Drawing.Font("Segoe UI", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.LabelPass.ForeColor = System.Drawing.Color.FromArgb(CType(CType(44, Byte), Integer), CType(CType(62, Byte), Integer), CType(CType(80, Byte), Integer))
+        Me.LabelPass.Location = New System.Drawing.Point(30, 85)
+        Me.LabelPass.Name = "LabelPass"
+        Me.LabelPass.Size = New System.Drawing.Size(105, 23)
+        Me.LabelPass.TabIndex = 2
+        Me.LabelPass.Text = "PASSWORD"
         '
-        'Label3
+        'txtPass
         '
-        Me.Label3.AutoSize = True
-        Me.Label3.Font = New System.Drawing.Font("Yu Gothic", 20.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.ForeColor = System.Drawing.Color.Snow
-        Me.Label3.Location = New System.Drawing.Point(24, 35)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(354, 35)
-        Me.Label3.TabIndex = 0
-        Me.Label3.Text = "POINT OF SALE SYSTEM"
+        Me.txtPass.BackColor = System.Drawing.Color.White
+        Me.txtPass.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.txtPass.Font = New System.Drawing.Font("Segoe UI", 11.0!)
+        Me.txtPass.Location = New System.Drawing.Point(150, 80)
+        Me.txtPass.Name = "txtPass"
+        Me.txtPass.Size = New System.Drawing.Size(280, 32)
+        Me.txtPass.TabIndex = 3
+        Me.txtPass.UseSystemPasswordChar = True
         '
-        'Button1
+        'btnLogin
         '
-        Me.Button1.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(192, Byte), Integer))
-        Me.Button1.Font = New System.Drawing.Font("Yu Gothic UI", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.Location = New System.Drawing.Point(45, 407)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(113, 57)
-        Me.Button1.TabIndex = 5
-        Me.Button1.Text = "CANCEL"
-        Me.Button1.UseVisualStyleBackColor = False
+        Me.btnLogin.BackColor = System.Drawing.Color.FromArgb(CType(CType(39, Byte), Integer), CType(CType(174, Byte), Integer), CType(CType(96, Byte), Integer))
+        Me.btnLogin.FlatAppearance.BorderSize = 0
+        Me.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnLogin.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
+        Me.btnLogin.ForeColor = System.Drawing.Color.White
+        Me.btnLogin.Location = New System.Drawing.Point(310, 440)
+        Me.btnLogin.Name = "btnLogin"
+        Me.btnLogin.Size = New System.Drawing.Size(150, 60)
+        Me.btnLogin.TabIndex = 2
+        Me.btnLogin.Text = "LOGIN"
+        Me.btnLogin.UseVisualStyleBackColor = False
         '
-        'btnlogin
+        'btnCancel
         '
-        Me.btnlogin.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(192, Byte), Integer), CType(CType(255, Byte), Integer))
-        Me.btnlogin.Font = New System.Drawing.Font("Yu Gothic UI", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnlogin.Location = New System.Drawing.Point(237, 407)
-        Me.btnlogin.Name = "btnlogin"
-        Me.btnlogin.Size = New System.Drawing.Size(113, 57)
-        Me.btnlogin.TabIndex = 6
-        Me.btnlogin.Text = "LOGIN"
-        Me.btnlogin.UseVisualStyleBackColor = False
+        Me.btnCancel.BackColor = System.Drawing.Color.FromArgb(CType(CType(189, Byte), Integer), CType(CType(195, Byte), Integer), CType(CType(199, Byte), Integer))
+        Me.btnCancel.FlatAppearance.BorderSize = 0
+        Me.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.btnCancel.Font = New System.Drawing.Font("Segoe UI", 11.0!, System.Drawing.FontStyle.Bold)
+        Me.btnCancel.ForeColor = System.Drawing.Color.FromArgb(CType(CType(44, Byte), Integer), CType(CType(62, Byte), Integer), CType(CType(80, Byte), Integer))
+        Me.btnCancel.Location = New System.Drawing.Point(60, 440)
+        Me.btnCancel.Name = "btnCancel"
+        Me.btnCancel.Size = New System.Drawing.Size(150, 60)
+        Me.btnCancel.TabIndex = 3
+        Me.btnCancel.Text = "CANCEL"
+        Me.btnCancel.UseVisualStyleBackColor = False
         '
         'FrmLogin
         '
-        Me.AccessibleRole = System.Windows.Forms.AccessibleRole.None
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(405, 492)
-        Me.Controls.Add(Me.btnlogin)
-        Me.Controls.Add(Me.Button1)
-        Me.Controls.Add(Me.GroupBox2)
-        Me.Controls.Add(Me.GroupBox1)
+        Me.BackColor = System.Drawing.Color.White
+        Me.ClientSize = New System.Drawing.Size(540, 560)
+        Me.Controls.Add(Me.pnlHeader)
+        Me.Controls.Add(Me.pnlLogin)
+        Me.Controls.Add(Me.btnLogin)
+        Me.Controls.Add(Me.btnCancel)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None
         Me.Name = "FrmLogin"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "Form1"
-        Me.GroupBox1.ResumeLayout(False)
-        Me.GroupBox1.PerformLayout()
-        Me.GroupBox2.ResumeLayout(False)
-        Me.GroupBox2.PerformLayout()
+        Me.Text = "Login"
+        Me.pnlHeader.ResumeLayout(False)
+        Me.pnlHeader.PerformLayout()
+        Me.pnlLogin.ResumeLayout(False)
+        Me.pnlLogin.PerformLayout()
         Me.ResumeLayout(False)
 
     End Sub
 
-    Friend WithEvents txtpass As TextBox
-    Friend WithEvents txtuser As TextBox
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents GroupBox1 As GroupBox
-    Friend WithEvents GroupBox2 As GroupBox
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Button1 As Button
-    Friend WithEvents btnlogin As Button
-    Friend WithEvents DASDA As Label
-    Friend WithEvents lblrole As Label
+    Friend WithEvents pnlHeader As Panel
+    Friend WithEvents lblTitle As Label
+    Friend WithEvents pnlLogin As Panel
+    Friend WithEvents LabelUser As Label
+    Friend WithEvents txtUser As TextBox
+    Friend WithEvents LabelPass As Label
+    Friend WithEvents txtPass As TextBox
+    Friend WithEvents lblRoleTitle As Label
+    Friend WithEvents lblRole As Label
+    Friend WithEvents btnLogin As Button
+    Friend WithEvents btnCancel As Button
 End Class

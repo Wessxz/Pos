@@ -29,7 +29,7 @@ Public Class frmSales
         End If
 
         Try
-            Using conn As MySqlConnection = GetConnection()
+            Using conn As MySqlConnection = dbconnection.GetConnection()
                 conn.Open()
 
                 Dim sql As String =
@@ -38,7 +38,6 @@ Public Class frmSales
     DATE_FORMAT(s.SaleDate, '%Y-%m-%d %H:%i') AS 'Date & Time',
     p.ItemName AS 'Product',
     p.Category AS 'Category',
-    p.Barcode AS 'Barcode',
     si.Quantity AS 'Qty',
     p.Price AS 'Unit Price',
     si.Subtotal AS 'Subtotal',
@@ -111,4 +110,5 @@ LIMIT 0, 50;"
     Private Sub btnFilter_Click(sender As Object, e As EventArgs) Handles btnFilter.Click
         LoadSalesData(txtSearch.Text.Trim())
     End Sub
+
 End Class
